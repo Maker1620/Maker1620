@@ -1,7 +1,4 @@
-- 👋 Hi, I’m @Maker1620
-- 👀 I’m interested in drones, CAD, GIS, and of course my doggo who I take in the woods to enjoy some time.
-
-<!---
-Maker1620/Maker1620 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Hi, I’m @Maker1620
+- I’m interested in solving problems.  Sometimes they're just my problems and other times I'll find fellow humans who have the same/similar ones and my solution works for them.  That's a good feeling.
+- I'm going to find a way to make this my entire Portfolio because I don't enjoy telling others what I've done or what my capabilities are, I'd rather just show you.
+- My greatest hobbies are sailing and woodworking.  Both of them require a level of productivity (what I consider a healthy combination of efficiency and effectiveness) and neither are things that my challenge-addicted brain needs in order to maintain focus.
